@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "sourceSha256": "a58c18f3b5a91cbafa67b1db64e6ef0a3d76026bf91d5d9f46be126314d21f7d",
-  "createdAt": 1792664251795,
-  "feedVersion": "2026 September (D)_20261021",
+  "sourceSha256": "22d69ea78ddcd039c33e63ba2f272bbff1996226767442c50ac35cdefa308f98",
+  "createdAt": 1795962078273,
+  "feedVersion": "2026 November_20261111",
   "timezone": "America/Toronto",
-  "validFrom": "2026-10-19",
-  "validTo": "2026-11-28",
-  "sha256": "e88884e39b5d787281fb35b4328de1541da6d67ea2d2f5654e9ee896f883e6e7",
-  "bytes": 4650267,
+  "validFrom": "2026-11-29",
+  "validTo": "2027-02-06",
+  "sha256": "6d43a8f525b4bab00ef5aff6f1dd6294b76dc4b67cc0035ca328e7cd10f92350",
+  "bytes": 5183646,
   "file": "schedule.json"
 }
